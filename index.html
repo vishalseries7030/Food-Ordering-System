@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Food Menu • F3</title>
+  <link rel="stylesheet" href="./style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Auth Header -->
+  <header class="auth-header">
+    <div class="welcome-text">
+      🍽️ Welcome to Foodies Hub - Where Every Bite Matters!
+    </div>
+    <div class="auth-buttons">
+      <button class="auth-btn login" onclick="handleLogin()">
+        👤 Login
+      </button>
+      <button class="auth-btn signup" onclick="handleSignup()">
+        ✨ Sign Up
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <div class="main-container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="brand">
+        <img src="https://t3.ftcdn.net/jpg/04/52/42/68/240_F_452426895_phyjW0MCIDqDQAErpaTwSVw02y770RRS.jpg" alt="logo" class="brand-logo"/>
+        <div class="brand-text">
+          <h2>🍔 Foodies Hub</h2>
+          <p>Eat Fresh • Live Better</p>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#" class="active">🍽 Menu</a></li>
+          <li><a href="#" id="viewOrderBtn">🛒 Your Order</a></li>
+          <li><a href="#">👤 Profile</a></li>
+          <li><a href="#">📜 About</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main Page -->
+    <div class="page">
+      <!-- Top Bar -->
+      <header class="topbar">
+        <div class="search">
+          <input id="searchInput" type="text" placeholder="🔍 Search Food Item..." />
+        </div>
+        <div class="actions">
+          <button id="orderBtn" class="btn primary">Place Order</button>
+        </div>
+      </header>
+
+      <!-- Hero Section -->
+      <section class="hero">
+        <img
+          src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1600&auto=format&fit=crop"
+          alt="Food Banner"
+        />
+        <div class="hero-text">
+          <h1>Delicious Meals, Delivered Fast 🚀</h1>
+          <p>Order your favorite food anytime, anywhere</p>
+        </div>
+      </section>
+
+      <!-- Content -->
+      <main class="content">
+        <h3>🍔 Our Menu</h3>
+        <div id="menuItems" class="grid"></div>
+
+        <h3>📢 Order Updates</h3>
+        <pre id="output" class="output"></pre>
+      </main>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>🍔 Foodies Hub</h4>
+        <p>Your ultimate destination for delicious meals delivered fresh and fast. We bring the best flavors right to your doorstep with love and care.</p>
+        <div class="social-links">
+          <a href="#" title="Facebook">📘</a>
+          <a href="#" title="Twitter">🐦</a>
+          <a href="#" title="Instagram">📷</a>
+          <a href="#" title="YouTube">📹</a>
+        </div>
+      </div>
+      
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#">🏠 Home</a></li>
+          <li><a href="#">🍽️ Menu</a></li>
+          <li><a href="#">📦 Track Order</a></li>
+          <li><a href="#">💳 Payment</a></li>
+          <li><a href="#">🎁 Offers</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-section">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">📞 Contact Us</a></li>
+          <li><a href="#">❓ FAQ</a></li>
+          <li><a href="#">🔒 Privacy Policy</a></li>
+          <li><a href="#">📋 Terms & Conditions</a></li>
+          <li><a href="#">💬 Live Chat</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-section">
+        <h4>Contact Info</h4>
+        <p>📍 123 Food Street, Flavor City, FC 12345</p>
+        <p>📞 +1 (555) 123-FOOD</p>
+        <p>✉️ hello@foodieshub.com</p>
+        <p>🕒 Open 24/7 for your cravings!</p>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2025 Foodies Hub. Made with ❤️ for food lovers everywhere. All rights reserved by vishal.</p>
+    </div>
+  </footer>
+
+  <!-- Order Summary Panel -->
+  <div id="orderPanel" class="panel hidden">
+    <div class="panel-content">
+      <div class="panel-header">
+        <h3>Your Order</h3>
+        <button id="closePanel" class="btn close-btn">✕</button>
+      </div>
+      <ul id="orderList" class="order-list"></ul>
+      <button class="btn primary" id="checkoutBtn">Checkout ✅</button>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
